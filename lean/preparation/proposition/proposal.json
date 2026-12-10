@@ -1,0 +1,94 @@
+{
+  "clauses": [
+    {
+      "excerpt": "The parameter $k$ ranges over the positive integers. A natural number $a$ is a term exactly when $8a=k(k+9)$ for some such $k$.",
+      "id": "term-definition",
+      "lean_fragment": "∃ k : ℕ, 0 < k ∧ 8 * a = k * (k + 9)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is $k(k+9)/8$ an integer exactly when $k=8m-1$ or $k=8m$ for some positive integer $m$?",
+      "id": "integral-parameters",
+      "lean_fragment": "(∀ k : ℕ, 0 < k →\n    (8 ∣ k * (k + 9) ↔ ∃ m : ℕ, 0 < m ∧ (k + 1 = 8 * m ∨ k = 8 * m)))",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is $17$ a prime term",
+      "id": "prime-term-17",
+      "lean_fragment": "(orlovskyA165719IsTerm 17 ∧ Nat.Prime 17)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "is every other integer value of $k(k+9)/8$ composite?",
+      "id": "other-terms-composite",
+      "lean_fragment": "(∀ a : ℕ, orlovskyA165719IsTerm a → a ≠ 17 → 1 < a ∧ ¬ Nat.Prime a)",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-cea5a35c3bb9765afe21f586e0731c284bcbc731",
+  "reading": {
+    "en": {
+      "contribution": "The target states both directions of the exact parameter criterion, certifies that 17 is a prime term, and states that every different term is composite.",
+      "credit": "Vladimir Joseph Stephan Orlovsky submitted the sequence. The first COMMENTS question is unsigned. Bill McEachen signed the parameter conjecture. Harvey P. Dale recorded a finite check. The fixed Trureturing declaration proves both assertions.",
+      "motivation": "OEIS A165719 keeps the integral values of a quadratic over positive inputs. Its COMMENTS and FORMULA ask which terms are prime and which inputs give integer values.",
+      "statement": "Consider the integer values of $k(k+9)/8$ as $k$ ranges over the positive integers.\n\n1. Is $k(k+9)/8$ an integer exactly when $k=8m-1$ or $k=8m$ for some positive integer $m$?\n2. Is $17$ a prime term, and is every other integer value of $k(k+9)/8$ composite?",
+      "title": "Integral parameters and the unique prime term of OEIS A165719"
+    },
+    "zh": {
+      "contribution": "冻结命题写出整值参数分类的两个方向，确认 17 是素数项，并要求每个与 17 不同的数列项都是合数。",
+      "credit": "序列由 Vladimir Joseph Stephan Orlovsky 提交，评论栏首问未署名。Bill McEachen 署名提出参数猜想，Harvey P. Dale 记录有限范围核查。固定的 Trureturing 声明证明两问。",
+      "motivation": "OEIS A165719 收录二次式在正整数参数下产生的整数值。评论栏询问剩余项的合数性，公式栏提出整值参数分类。",
+      "statement": "设 $k$ 取遍正整数，考察 $k(k+9)/8$ 的整数值。\n\n1. $k(k+9)/8$ 为整数，当且仅当存在正整数 $m$ 使 $k=8m-1$ 或 $k=8m$ 吗？\n2. $17$ 是数列中的素数项吗？$k(k+9)/8$ 的其余整数值是否都是合数？",
+      "title": "OEIS A165719 的整值参数与唯一素数项"
+    }
+  },
+  "repository": "lean4human/L4H-20261210-161904-217F-oeis-a165719-eighth-quadratic-integrality-and-sole-prime",
+  "review_scope": {
+    "boundary_cases": "The source starts with the fractional values at k = 1 through k = 6, followed by 14 at k = 7 and 17 at k = 8. The Lean term predicate uses the same positive domain.",
+    "correspondence": {
+      "conclusion": "Lean conjoins the full integrality equivalence, membership and primality of 17, and compositeness of every other sequence value.",
+      "correspondence": "Divisibility represents integrality of the rational quotient, successor equality represents the first parameter form, and the strict bound with nonprimality represents compositeness.",
+      "definitions": "A natural number is a term exactly when one positive natural parameter satisfies the equality obtained by clearing the rational denominator.",
+      "hypotheses": "The parameter k and the witness m are positive naturals. The composite clause applies to natural values with term membership and a value distinct from 17.",
+      "reviewer": "site-review-rhsHr7UGXtbsYltJt_xDhTES4x5b3xvx3_YSSuedYxY",
+      "scope": "The two independently identifiable prompts are combined as in the pinned problem archive. The conditional observation in FORMULA has the same sole-prime scope as COMMENTS.",
+      "source_statement": "The OEIS NAME and EXAMPLE define the sequence. The first COMMENTS entry asks about the terms other than 17 and FORMULA gives the signed parameter conjecture."
+    },
+    "dependencies": "The target imports Mathlib and defines term membership with natural arithmetic. The cited fixed theorem has the same proposition after unfolding the two membership predicates.",
+    "domains": "The OEIS example restricts k to positive inputs. Term candidates a are natural numbers, and each integrality witness m is positive.",
+    "nonvacuity": "The source example supplies both integral and fractional inputs, and the term 14 belongs to the scope of the compositeness clause.",
+    "preparer": "site-publication-cea5a35c3bb9765afe21f586e0731c284bcbc731",
+    "reviewer": "site-review-rhsHr7UGXtbsYltJt_xDhTES4x5b3xvx3_YSSuedYxY",
+    "source_sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910",
+    "target_digest": "c1cb966d4d9bfeabcf69ae9f1c7231c8634ccfc586ec8291ac2e951530cab323"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Vladimir Joseph Stephan Orlovsky",
+      "Bill McEachen"
+    ],
+    "locator": "OEIS A165719, first COMMENTS entry (%C), “Are all others composite?”, and the FORMULA conjecture (%F) signed by Bill McEachen on May 6, 2026. NAME (%N) and EXAMPLE (%e) specify the expression and the positive parameter.",
+    "path": "README.md",
+    "prior_credit": "Orlovsky submitted the sequence. The first COMMENTS entry poses the compositeness question without a signature. Bill McEachen stated the parameter conjecture on May 6, 2026. Harvey P. Dale recorded a check of the first million terms on January 7, 2020. The Trureturing declaration cited below proves both assertions for the full positive parameter range.",
+    "revision": "cea5a35c3bb9765afe21f586e0731c284bcbc731",
+    "sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910"
+  },
+  "source_digest": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910",
+  "sources": {
+    "README.md": {
+      "sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef orlovskyA165719IsTerm (a : ℕ) : Prop :=\n  ∃ k : ℕ, 0 < k ∧ 8 * a = k * (k + 9)\n\ndef wishpool_target_prop : Prop :=\n  (∀ k : ℕ, 0 < k →\n    (8 ∣ k * (k + 9) ↔ ∃ m : ℕ, 0 < m ∧ (k + 1 = 8 * m ∨ k = 8 * m))) ∧\n  (orlovskyA165719IsTerm 17 ∧ Nat.Prime 17) ∧\n  (∀ a : ℕ, orlovskyA165719IsTerm a → a ≠ 17 → 1 < a ∧ ¬ Nat.Prime a)\n",
+    "state": "preparing",
+    "target_digest": "c1cb966d4d9bfeabcf69ae9f1c7231c8634ccfc586ec8291ac2e951530cab323"
+  },
+  "target_id": "proposition"
+}

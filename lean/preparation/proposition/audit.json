@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The EXAMPLE begins at k = 1 and records 14 and 17 at k = 7 and k = 8. Positivity excludes the zero input.",
+      "clause": "term-definition",
+      "conclusion": "The proposition holds exactly when the natural value a satisfies the numerator equation for some permitted input.",
+      "definitions": "The OEIS NAME and EXAMPLE retain integer values of the rational expression. The Lean equality clears the denominator eight.",
+      "dependencies": "The encoding uses natural-number multiplication and addition, with ordinary rational equality cleared by the fixed positive denominator.",
+      "hypotheses": "The witness is explicitly constrained by 0 < k. The parameter and candidate value are natural numbers in the Lean definition.",
+      "nonvacuity": "The original example exhibits a = 14 with witness k = 7 and a = 17 with witness k = 8.",
+      "quantifiers": "The definition takes a natural candidate value a and requires one positive natural witness k for that value.",
+      "scope_and_credit": "The OEIS NAME and EXAMPLE define the terms. Its AUTHOR credits the sequence to Vladimir Joseph Stephan Orlovsky and its EXTENSIONS credits R. J. Mathar for simplifying the definition.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first positive witness m = 1 gives k = 7 and k = 8. The earlier positive inputs k = 1 through k = 6 have fractional values in the source example.",
+      "clause": "integral-parameters",
+      "conclusion": "The equivalence asserts that each integral input belongs to one of the listed pairs and that each input in those pairs has an integral value.",
+      "definitions": "Eight divides the numerator exactly when the rational quotient is an integer. The statement k = 8m minus one is represented by the equivalent successor equality.",
+      "dependencies": "The criterion uses natural divisibility and arithmetic from Mathlib. It is the first conjunct and carries its own quantifiers and domain.",
+      "hypotheses": "The antecedent restricts the universal parameter to positive inputs and the existential witness is required to be positive in both branches.",
+      "nonvacuity": "The source example displays integral inputs 7 and 8 as well as the fractional value 5/4 at input 1, so both sides of the classification have concrete instances.",
+      "quantifiers": "For each positive natural k the divisibility condition is equivalent to the existence of a positive natural m satisfying either parameter equation.",
+      "scope_and_credit": "Bill McEachen signed the FORMULA conjecture on May 6, 2026. His conditional second sentence refers to the separate sole-prime conclusion.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The fixed value 17 is greater than one and occurs at the allowed input k = 8 in the source example.",
+      "clause": "prime-term-17",
+      "conclusion": "The conjunct asserts both that 17 belongs to the sequence and that 17 is a prime natural number.",
+      "definitions": "Term membership is the defined numerator equality. Mathematical primality of the natural number is represented by Nat.Prime.",
+      "dependencies": "The conjunct uses the same term predicate as the first displayed definition and the Mathlib predicate Nat.Prime.",
+      "hypotheses": "Membership inherits the positive-input restriction. The fixed assertion of primality has no further mathematical premise.",
+      "nonvacuity": "The EXAMPLE lists 17 among the initial integer values. The fixed Lean proof supplies witness 8 and establishes Nat.Prime 17.",
+      "quantifiers": "The conjunct concerns one fixed value, 17. Its membership predicate supplies an existential positive input.",
+      "scope_and_credit": "The unsigned first COMMENTS entry identifies 17 as prime and the example exhibits the term. The fixed Trureturing result formally establishes both facts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The exception is on the value 17 and is handled by the preceding conjunct. The strict lower bound deals explicitly with values zero and one.",
+      "clause": "other-terms-composite",
+      "conclusion": "Every qualifying term a satisfies 1 < a and is nonprime, jointly giving the full compositeness requested in COMMENTS.",
+      "definitions": "A sequence value uses the same numerator equality. Composite is encoded by being greater than one and satisfying the negation of Nat.Prime.",
+      "dependencies": "The statement depends on the term predicate and Mathlib primality. Dale’s bounded check is historical evidence for an initial segment.",
+      "hypotheses": "The two antecedents of the implication require term membership and a value distinct from 17, exactly the range of the other terms.",
+      "nonvacuity": "The example exhibits a = 14, with witness k = 7. This term is distinct from 17 and provides an instance of the universal implication.",
+      "quantifiers": "The conclusion applies to every natural value a with a positive parameter witness, subject to the exception a = 17.",
+      "scope_and_credit": "The COMMENTS question is unsigned. Harvey P. Dale recorded the first-million-term check in 2020. The Trureturing theorem addresses all terms.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ae25d002e1e60486b77d4bca0160c0be02eadbd13318b621f7cde47ae2471ea2",
+  "repository": "lean4human/L4H-20261210-161904-217F-oeis-a165719-eighth-quadratic-integrality-and-sole-prime",
+  "reviewer_operation": "site-review-rhsHr7UGXtbsYltJt_xDhTES4x5b3xvx3_YSSuedYxY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The OEIS NAME and positive-input EXAMPLE determine the term definition. The first COMMENTS entry identifies 17 and asks whether every other term is composite. The signed FORMULA entry conjectures the exact positive parameter pairs and conditionally repeats the sole-prime conclusion. The frozen target covers the term definition, both sides of the parameter equivalence, the membership and primality of 17, and compositeness of each distinct remaining term. Dale’s adjacent entry covers the first million terms. The pinned Trureturing declaration covers the complete quantified proposition.",
+  "source_digest": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910",
+  "target_id": "proposition"
+}
