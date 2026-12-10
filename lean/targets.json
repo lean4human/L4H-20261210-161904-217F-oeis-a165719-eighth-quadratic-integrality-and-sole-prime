@@ -24,6 +24,30 @@
           "value": "整值参数分类给出产生数列项的全部正整数输入，素性结论则确定这些项中哪些是素数。"
         }
       },
+      "review": {
+        "boundary_cases": "The source starts with the fractional values at k = 1 through k = 6, followed by 14 at k = 7 and 17 at k = 8. The Lean term predicate uses the same positive domain.",
+        "correspondence": {
+          "conclusion": "Lean conjoins the full integrality equivalence, membership and primality of 17, and compositeness of every other sequence value.",
+          "correspondence": "Divisibility represents integrality of the rational quotient, successor equality represents the first parameter form, and the strict bound with nonprimality represents compositeness.",
+          "definitions": "A natural number is a term exactly when one positive natural parameter satisfies the equality obtained by clearing the rational denominator.",
+          "hypotheses": "The parameter k and the witness m are positive naturals. The composite clause applies to natural values with term membership and a value distinct from 17.",
+          "reviewer": "site-review-rhsHr7UGXtbsYltJt_xDhTES4x5b3xvx3_YSSuedYxY",
+          "scope": "The two independently identifiable prompts are combined as in the pinned problem archive. The conditional observation in FORMULA has the same sole-prime scope as COMMENTS.",
+          "source_statement": "The OEIS NAME and EXAMPLE define the sequence. The first COMMENTS entry asks about the terms other than 17 and FORMULA gives the signed parameter conjecture."
+        },
+        "dependencies": "The target imports Mathlib and defines term membership with natural arithmetic. The cited fixed theorem has the same proposition after unfolding the two membership predicates.",
+        "domains": "The OEIS example restricts k to positive inputs. Term candidates a are natural numbers, and each integrality witness m is positive.",
+        "evidence": {
+          "audit_sha256": "6870fdeee6c364b3582e4cbf1a00180d2d6e9f2e8f39bd59cdb8050365dd522e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ae25d002e1e60486b77d4bca0160c0be02eadbd13318b621f7cde47ae2471ea2"
+        },
+        "nonvacuity": "The source example supplies both integral and fractional inputs, and the term 14 belongs to the scope of the compositeness clause.",
+        "preparer": "site-publication-cea5a35c3bb9765afe21f586e0731c284bcbc731",
+        "reviewer": "site-review-rhsHr7UGXtbsYltJt_xDhTES4x5b3xvx3_YSSuedYxY",
+        "source_sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910",
+        "target_digest": "c1cb966d4d9bfeabcf69ae9f1c7231c8634ccfc586ec8291ac2e951530cab323"
+      },
       "source": {
         "authors": [
           "Vladimir Joseph Stephan Orlovsky",
@@ -35,7 +59,7 @@
         "revision": "cea5a35c3bb9765afe21f586e0731c284bcbc731",
         "sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "c1cb966d4d9bfeabcf69ae9f1c7231c8634ccfc586ec8291ac2e951530cab323"
     }
   }
