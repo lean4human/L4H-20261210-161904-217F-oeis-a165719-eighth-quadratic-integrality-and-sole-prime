@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-161904-217F-oeis-a165719-eighth-quadratic-integrality-and-sole-prime",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Consider the integer values of $k(k+9)/8$ as $k$ ranges over the positive integers.\n\n1. Is $k(k+9)/8$ an integer exactly when $k=8m-1$ or $k=8m$ for some positive integer $m$?\n2. Is $17$ a prime term, and is every other integer value of $k(k+9)/8$ composite?",
+          "title": "Integral parameters and the unique prime term of OEIS A165719",
+          "value": "The classification gives exactly the positive inputs that produce sequence terms. The primality statement determines which of those values are prime."
+        },
+        "zh": {
+          "statement": "设 $k$ 取遍正整数，考察 $k(k+9)/8$ 的整数值。\n\n1. $k(k+9)/8$ 为整数，当且仅当存在正整数 $m$ 使 $k=8m-1$ 或 $k=8m$ 吗？\n2. $17$ 是数列中的素数项吗？$k(k+9)/8$ 的其余整数值是否都是合数？",
+          "title": "OEIS A165719 的整值参数与唯一素数项",
+          "value": "整值参数分类给出产生数列项的全部正整数输入，素性结论则确定这些项中哪些是素数。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Vladimir Joseph Stephan Orlovsky",
+          "Bill McEachen"
+        ],
+        "locator": "OEIS A165719, first COMMENTS entry (%C), “Are all others composite?”, and the FORMULA conjecture (%F) signed by Bill McEachen on May 6, 2026. NAME (%N) and EXAMPLE (%e) specify the expression and the positive parameter.",
+        "path": "README.md",
+        "prior_credit": "Orlovsky submitted the sequence. The first COMMENTS entry poses the compositeness question without a signature. Bill McEachen stated the parameter conjecture on May 6, 2026. Harvey P. Dale recorded a check of the first million terms on January 7, 2020. The Trureturing declaration cited below proves both assertions for the full positive parameter range.",
+        "revision": "cea5a35c3bb9765afe21f586e0731c284bcbc731",
+        "sha256": "b5d818a8881ed7e5f26108bbe1d3d6eb317b5ce86d65b9a880fae938fc6ab910"
+      },
+      "state": "preparing",
+      "target_digest": "c1cb966d4d9bfeabcf69ae9f1c7231c8634ccfc586ec8291ac2e951530cab323"
+    }
+  }
 }
